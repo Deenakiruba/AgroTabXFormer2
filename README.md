@@ -35,9 +35,10 @@ xgboost 3.4.0
 numpy, pandas, scipy, matplotlib
 shap            
 ## Version history
-
+```
 - **v2:** five-fold cross-validation with purging, five seeds and three baselines; PyTorch implementation; ablation, threshold sensitivity, SHAP and error propagation. Supersedes v1.
 - **v1:** earlier analysis, retained for record only. Its results are not those reported in the paper.
+
 
 ## Citation
 
